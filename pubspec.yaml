@@ -1,0 +1,85 @@
+name: frost_alert
+description: "Sistema Inteligente de Alertas Tempranas Contra Heladas"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Estado y arquitectura MVVM
+  provider: ^6.1.1
+  get: ^4.6.6
+
+  # Base de datos local
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  shared_preferences: ^2.3.2
+
+  # HTTP y API REST
+  http: ^1.2.2
+
+  # Bluetooth HC-05 / HC-06
+  flutter_blue_plus: ^1.31.15
+  permission_handler: ^11.3.1
+
+  # Conectividad WiFi / Red
+  connectivity_plus: ^6.0.5
+  wifi_iot: ^0.3.0
+
+  # GPS y Mapas
+  geolocator: ^12.0.0
+  google_maps_flutter: ^2.7.0
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # Notificaciones locales
+  flutter_local_notifications: ^17.2.2
+  awesome_notifications: ^0.10.0
+
+  # Generación de reportes
+  pdf: ^3.11.0
+  printing: ^5.13.3
+  excel: ^4.0.2
+  csv: ^6.0.0
+
+  # Gráficos
+  fl_chart: ^0.68.0
+  syncfusion_flutter_charts: ^24.2.7
+
+  # UI y utilidades
+  intl: ^0.19.0
+  uuid: ^4.4.0
+  crypto: ^3.0.3
+  bcrypt: ^1.1.3
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  lottie: ^3.1.2
+  google_fonts: ^6.2.1
+  font_awesome_flutter: ^10.7.0
+  flutter_launcher_icons: ^0.14.1
+  share_plus: ^9.0.0
+  open_filex: ^4.5.0
+  file_picker: ^8.0.4
+
+  # Machine Learning (preparado para IA futura)
+  tflite_flutter: ^0.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/fonts/
